@@ -20,3 +20,6 @@ libs/
 
 # Texture pipeline raw concept art (large, not needed for the build)
 tools/raw/
+
+# Local build artifacts kept for handoff
+artifacts/
