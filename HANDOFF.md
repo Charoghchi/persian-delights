@@ -50,11 +50,14 @@ the previous chat's text ever resurfaces, reconcile names against this tree.
 
 - `gradle build` on 26.3 → **BUILD SUCCESSFUL** (Loom 1.19.7, loader 0.20.1,
   fabric-api 0.169.0+26.3, JDK 25, MC 26.3 unobfuscated — no remap step).
+  Jar: `build/libs/persian-delights-0.1.0a.jar` (copy kept in `artifacts/`,
+  also at `/home/user/persian-delights-0.1.0a.jar`).
+- `gradle compileJava` on 26.2 (fabric-api 0.161.1+26.2) → **BUILD SUCCESSFUL** (local)
+- `gradle compileJava` on 26.1.2 (fabric-api 0.155.4+26.1.2) → **BUILD SUCCESSFUL** (local)
 - CI matrix in `.github/workflows/build.yml`: 26.3 / 26.2 / 26.1.2 with
   fabric-api 0.169.0+26.3 / 0.161.1+26.2 / 0.155.4+26.1.2 and an optional
-  "Fetch HakuLib" step (continue-on-error). Locally only 26.3 was built;
-  26.2 / 26.1.2 are expected to pass (same API in both API jars, verified by
-  javap on the Fabric API jars only — NOT compiled against those game jars).
+  "Fetch HakuLib" step (continue-on-error). All three versions have now been
+  compiled locally; the CI has not been run (push happens on the author's side).
 
 ### Gotchas that bit us
 
