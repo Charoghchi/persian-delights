@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "persian-delights",
+	"version": "${version}",
+	"name": "Persian Delights",
+	"description": "A content mod about Iranian food, tea, herbs and craft. 0.1.0a: pantry groceries and the first creative tab.",
+	"authors": [
+		"Haku (Charoghchi)"
+	],
+	"contact": {
+		"homepage": "https://github.com/Charoghchi/persian-delights",
+		"sources": "https://github.com/Charoghchi/persian-delights"
+	},
+	"license": "MIT",
+	"icon": "assets/persian-delights/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.haku.persian_delights.PersianDelights"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.1 <26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"hakulib": "*"
+	}
+}

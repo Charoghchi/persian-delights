@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local soft dependency (downloaded from HakuLib releases, not tracked)
+libs/
+
+# Texture pipeline raw concept art (large, not needed for the build)
+tools/raw/
