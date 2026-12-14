@@ -36,6 +36,14 @@ sensory moment first, numbers second.
 2. The hookah works with **fruit and herb mixes** (pomegranate, rose water,
    mint). No tobacco, no nicotine, no content warnings needed on platforms.
 3. Haft-Sin and Nowruz are 0.7.0b, not now.
+4. The project will be **published on GitHub** once it is complete: keep the
+   history clean (small imperative commits), the README ready for outsiders.
+5. The final release of 0.1.0a adds **immersive animations** for eating and
+   for hookah puffing. These are the documented reason the single client-side
+   mixin exception exists (Camera / HeldItemRenderer); they ship last, behind
+   a config flag, and the mod must remain complete without them.
+6. Work slowly: one small step per session, build green before the next step.
+   Nothing new gets written while the previous step is unverified.
 
 ## 5. Milestones
 
@@ -68,6 +76,27 @@ steam while held, empty estekan returned after drinking, short warmth effect
   and leaves ash at the bottom of the glass
 
 **Doogh** — drinkable, low saturation, puts out fire, fizz particles.
+
+#### 0.2.0a — immersion pass (final release of the milestone)
+
+The *final* 0.2.0a release turns the two signature actions into moments.
+This is deliberately a separate pass, done after the logic above is green.
+
+*Eating/drinking (requires the hand/held-item view)*
+- Eating a dish and drinking chai both play with the hand raised into view:
+  a small lift + tilt of the held item, synchronized with chewing/sipping
+  sound; optional crumbs/steam particles at the mouth area
+- Chai: estekan raises, tea-level in the glass drops, empty estekan returns
+- Requires the single client-side mixin (HeldItemRenderer). Behind a config
+  flag: enabled by default in the final release, and the mod still loads
+  and plays fine with the flag off.
+
+*Hookah puff*
+- Camera eases toward the hookah mouthpiece, smoke fills the screen edge,
+  a slow inhale (lowpass-ish sound pitch sweep on the vanilla gurgle layer),
+  then the puff blows out in front of the player with a smoke ring
+- Requires the single client-side mixin (GameRenderer/Camera) — same flag
+- Everything else (gurgle, bubbles, smoke ring particles) stays mixin-free
 
 ### 0.3.0a — The table
 Koobideh, joojeh kabab, ghormeh sabzi, fesenjan, ash reshteh, tahchin,

@@ -2,6 +2,23 @@
 
 Internal notes for the next agent/session. English, like the code.
 
+## Standing orders from the author (2026-12-14)
+
+1. **The project will be published on GitHub once it is complete.** Keep the
+   history clean: small imperative commits, no debris, README fit for outsiders.
+2. **Final 0.1.0a release** gets immersive animations for eating food and for
+   hookah puffing. They are planned as the LAST step of the milestone, behind
+   the config flag, on top of the working logic.
+3. **Go slow.** This project will take many sessions. Do NOT try to build a
+   whole milestone in one turn — one small step, build green, then the next.
+   Unverified piles of code are what breaks the mod and makes fixes expensive.
+
+Starting point for a new session: JDK 25 + Gradle 9.9.3 live in
+`~/.local/tools/`, the Gradle cache is `~/.gradle`, and
+`./gradlew build` (or `gradle build` with `JAVA_HOME` set) has produced
+`artifacts/persian-delights-0.1.0a.jar` — but the sandbox may be fresh, so
+re-install if `~/.local/tools` is gone.
+
 ## What happened before this session
 
 - 0.1.0a sources were written in an earlier Arena chat but **never compiled**.
